@@ -36,12 +36,12 @@ export interface CombinedTimeSaved {
 /**
  * Exact compliance-engineer time-saved formula matching the Brazil, Colombia, and Peru dashboards:
  * - 5 min per official source checked
- * - 2 min per noisy candidate triaged/filtered out
- * - 45 min per verified regulatory update (PDF read, bilingual summary, deadlines & takeaways)
+ * - 3 min per noisy candidate triaged/filtered out
+ * - 60 min per verified regulatory update (PDF read, bilingual summary, deadlines & takeaways)
  */
 export const MINUTES_PER_SOURCE_CHECK = 5;
-export const MINUTES_PER_NOISE_FILTERED = 2;
-export const MINUTES_PER_VERIFIED_UPDATE = 45;
+export const MINUTES_PER_NOISE_FILTERED = 3;
+export const MINUTES_PER_VERIFIED_UPDATE = 60;
 
 function computeMinutesForRuns(runs: RadarRunEntry[]): {
   runsCount: number;

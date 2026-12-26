@@ -36,7 +36,7 @@ export const ACTIVE_COUNTRIES: CountryConfig[] = [
     status: 'active',
     tagline: 'iGaming & iLottery Regulatory Intelligence',
     summary:
-      'Automated daily monitoring of Brazilian federal and state iGaming, sports betting, and iLottery regulatory developments.',
+      'Automated daily Brazil iGaming, sports betting & iLottery regulatory monitor covering SPA/MF, SIGAP, DOU, and 16+ state regulators (Lottopar, LOTERJ, ARSESP, LEMG, LOTEP, ARSP, LOTESUL, CearáPar, and more).',
     anchor: [-14.2, -51.9],
     runsDataUrl: 'https://iukekitem.github.io/Regulatory-Monitor-GoogleAPI-and-DashBoard/data/runs.json',
     products: [
@@ -58,7 +58,7 @@ export const ACTIVE_COUNTRIES: CountryConfig[] = [
     status: 'active',
     tagline: 'iGaming, Landbased & AML/CFT Radar',
     summary:
-      'Automated daily Colombia iGaming, landbased (MET/SCLM+), AML/CFT, and territorial lottery regulatory intelligence.',
+      'Automated daily Colombia iGaming, landbased (MET/SCLM+), AML/CFT & lottery regulatory monitor covering Coljuegos, CNJSA, UIAF, Función Pública, and Diario Oficial.',
     anchor: [4.6, -74.1],
     runsDataUrl: 'https://iukekitem.github.io/Colombia-Regulatory-Monitor-Dashboard/data/runs.json',
     products: [
