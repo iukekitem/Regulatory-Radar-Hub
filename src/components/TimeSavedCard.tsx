@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ChevronDown, Clock } from 'lucide-react';
 import {
   CombinedTimeSaved,
+  MINUTES_PER_NOISE_FILTERED,
   MINUTES_PER_SOURCE_CHECK,
   MINUTES_PER_VERIFIED_UPDATE,
   fetchCombinedTimeSaved,
@@ -86,8 +87,9 @@ export const TimeSavedCard: React.FC = () => {
             ))}
           </div>
           <div className="popover-footnote">
-            Auto-updates daily from each radar&apos;s live run log ({MINUTES_PER_SOURCE_CHECK}m /
-            source check + {MINUTES_PER_VERIFIED_UPDATE}m / verified update).
+            Matches each radar&apos;s formula ({MINUTES_PER_SOURCE_CHECK}m/source +{' '}
+            {MINUTES_PER_NOISE_FILTERED}m/noise filtered + {MINUTES_PER_VERIFIED_UPDATE}m/verified
+            update). Auto-updates daily.
           </div>
         </div>
       )}

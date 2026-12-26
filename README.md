@@ -4,6 +4,8 @@
 
 **Interactive 3D geospatial portal for Latin American Regulatory Intelligence Radars**
 
+### Live Website: [https://iukekitem.github.io/Regulatory-Radar-Hub/](https://iukekitem.github.io/Regulatory-Radar-Hub/)
+
 [![Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-2563eb?style=for-the-badge&logo=github)](https://iukekitem.github.io/Regulatory-Radar-Hub/)
 [![React](https://img.shields.io/badge/React-19-1d4ed8?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-1e40af?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
