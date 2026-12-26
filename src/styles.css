@@ -104,27 +104,23 @@ body,
   font-weight: 500;
 }
 
-/* Desktop split/overlapping hero stage */
+/* Desktop centered hero stage: globe scales fluidly with viewport, card sits right beside it */
 .stage {
   position: relative;
   z-index: 5;
   min-height: 100vh;
   width: 100%;
-  max-width: 1440px;
-  margin: 0 auto;
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  padding: 40px 44px;
+  justify-content: center;
+  padding: 24px clamp(24px, 3vw, 56px);
 }
 
 .globe-stage {
-  position: absolute;
-  left: -100px;
-  top: 52%;
-  transform: translateY(-48%);
-  width: min(1040px, 74vw, 108vh);
-  height: min(1040px, 74vw, 108vh);
+  position: relative;
+  flex: 0 0 auto;
+  width: min(104vh, 66vw);
+  height: min(104vh, 66vw);
   z-index: 2;
 }
 
@@ -145,8 +141,10 @@ body,
 .country-card {
   position: relative;
   z-index: 12;
-  width: 432px;
-  min-height: 560px;
+  flex: 0 0 auto;
+  width: clamp(380px, 26vw, 456px);
+  min-height: clamp(500px, 60vh, 620px);
+  margin-left: clamp(-72px, -3.2vw, -20px);
   max-width: 100%;
   display: flex;
   flex-direction: column;
@@ -497,6 +495,7 @@ body,
   .country-card {
     width: 100%;
     min-height: auto;
+    margin-left: 0;
     padding: 24px 22px;
   }
 
