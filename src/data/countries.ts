@@ -18,6 +18,8 @@ export interface CountryConfig {
   summary: string;
   /** Visual anchor point [lat, lon] for the floating pill & camera focus */
   anchor: [number, number];
+  /** Optional GitHub Pages runs.json endpoint used to calculate live cumulative time saved */
+  runsDataUrl?: string;
   products: ProductLink[];
 }
 
@@ -36,6 +38,7 @@ export const ACTIVE_COUNTRIES: CountryConfig[] = [
     summary:
       'Automated daily monitoring of Brazilian federal and state iGaming, sports betting, and iLottery regulatory developments.',
     anchor: [-14.2, -51.9],
+    runsDataUrl: 'https://iukekitem.github.io/Regulatory-Monitor-GoogleAPI-and-DashBoard/data/runs.json',
     products: [
       {
         id: 'br-radar',
@@ -57,6 +60,7 @@ export const ACTIVE_COUNTRIES: CountryConfig[] = [
     summary:
       'Automated daily Colombia iGaming, landbased (MET/SCLM+), AML/CFT, and territorial lottery regulatory intelligence.',
     anchor: [4.6, -74.1],
+    runsDataUrl: 'https://iukekitem.github.io/Colombia-Regulatory-Monitor-Dashboard/data/runs.json',
     products: [
       {
         id: 'co-radar',
@@ -78,6 +82,7 @@ export const ACTIVE_COUNTRIES: CountryConfig[] = [
     summary:
       'Automated daily Peru iGaming & sports betting regulatory monitor covering MINCETUR, DGJCMT, El Peruano, MEF, and SUNAT.',
     anchor: [-9.2, -75.0],
+    runsDataUrl: 'https://iukekitem.github.io/Peru-Regulatory-Monitor-Dashboard/data/runs.json',
     products: [
       {
         id: 'pe-radar',

@@ -33,6 +33,7 @@ Designed for **zero-cost static hosting on GitHub Pages**, the application rende
 - **Dynamic 3D-to-2D SVG Connector** — Projects the selected country's geographic anchor from 3D WebGL world space into live 2D viewport coordinates every frame, linking the floating tooltip pill to the glass card with a crisp rounded-elbow SVG connector.
 - **Live Markets + Coming Soon States** — Active countries expose direct **Open Regulatory Radar** links (plus room for multiple products per country); inactive countries gracefully display a **Coming soon** expansion card.
 - **Single-File Data Configuration** — Adding a new country (e.g., Mexico, Chile, Argentina) or a second product for an existing market takes a single entry in [`src/data/countries.ts`](src/data/countries.ts) without touching 3D rendering code.
+- **Live Combined Time-Saved Counter** — A discreet top-right card ([`TimeSavedCard.tsx`](src/components/TimeSavedCard.tsx)) fetches each active radar's live `data/runs.json` log on GitHub Pages and automatically increments total hours saved every day the radars refresh (with a click-to-expand per-country breakdown).
 - **Responsive Desktop & Mobile Layout** — Split overlapping hero composition on desktop (`>= 1024px`) and a clean stacked layout on tablet/mobile screens.
 
 ---

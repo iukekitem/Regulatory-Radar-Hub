@@ -3,6 +3,7 @@ import { ACTIVE_COUNTRIES, ACTIVE_COUNTRY_BY_ID, CountryConfig } from './data/co
 import { AnchorScreenPosition, InteractiveGlobe } from './components/InteractiveGlobe';
 import { CountryCard } from './components/CountryCard';
 import { ConnectorLine } from './components/ConnectorLine';
+import { TimeSavedCard } from './components/TimeSavedCard';
 
 export const App: React.FC = () => {
   const [selectedCountry, setSelectedCountry] = useState<CountryConfig>(ACTIVE_COUNTRIES[0]);
@@ -93,6 +94,8 @@ export const App: React.FC = () => {
         <span className="brand-divider">·</span>
         <span className="brand-region">Latin America</span>
       </header>
+
+      <TimeSavedCard />
 
       <div className="stage">
         <section className="globe-stage">

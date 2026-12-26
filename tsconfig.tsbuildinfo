@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/connectorline.tsx","./src/components/countrycard.tsx","./src/components/interactiveglobe.tsx","./src/data/countries.ts","./src/utils/geo.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/connectorline.tsx","./src/components/countrycard.tsx","./src/components/interactiveglobe.tsx","./src/components/timesavedcard.tsx","./src/data/countries.ts","./src/utils/geo.ts","./src/utils/timesaved.ts"],"version":"5.9.3"}
